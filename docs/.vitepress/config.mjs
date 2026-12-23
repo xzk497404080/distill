@@ -1,0 +1,1 @@
+export default {lang:'zh-CN',title:'Distill · 萃取',base:'/distill/',description:'信息会流走，思考会留下。',themeConfig:{outline:{level:[2,3],label:'本篇目录'},nav:[{text:'全部笔记',link:'/'},{text:'GitHub',link:'https://github.com/xzk497404080/distill'}]}, lastUpdated:false}
